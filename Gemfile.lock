@@ -568,7 +568,7 @@ GEM
       rubocop (~> 1.89)
       rubocop-rspec (~> 3.5)
     ruby-progressbar (1.13.0)
-    rubyzip (3.7.0)
+    rubyzip (3.7.1)
     sass-embedded (1.108.2)
       google-protobuf (~> 4.31)
       rake (~> 13.3)
