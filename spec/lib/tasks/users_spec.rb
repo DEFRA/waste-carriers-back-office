@@ -8,6 +8,7 @@ RSpec.describe "Users tasks" do
 
   describe "users:deactivate_inactive_users", type: :task do
     include_context "rake"
+
     let(:rake_task) { Rake::Task["users:deactivate_inactive_users"] }
     let(:active_user) { create(:user, active: true, role:) }
 
