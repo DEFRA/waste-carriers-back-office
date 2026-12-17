@@ -1,7 +1,15 @@
 GIT
-  remote: https://github.com/DEFRA/waste-carriers-engine
-  revision: 856f2f45f91f0d8dcdccf380736713cdaf9dfa85
+  remote: https://github.com/DEFRA/defra-ruby-padlock
+  revision: 6ffca849d2519bfb41d4312975441f96b9fe3569
   branch: main
+  specs:
+    defra_ruby_padlock (0.1.0)
+      rest-client (~> 2.1)
+
+GIT
+  remote: https://github.com/DEFRA/waste-carriers-engine
+  revision: 80c7f1f92c9455f7c4a4b4c089761ff83fcdf3e0
+  branch: feat/ruby-4629-route-card-payments-through-to-padlock
   specs:
     waste_carriers_engine (0.0.1)
       aasm (~> 5.5.0)
@@ -11,6 +19,7 @@ GIT
       defra_ruby_companies_house
       defra_ruby_email (~> 1.3.0)
       defra_ruby_govpay
+      defra_ruby_padlock
       defra_ruby_validators (~> 3.1)
       github_changelog_generator (~> 1.18.0)
       high_voltage (~> 5.0.0)
@@ -31,7 +40,7 @@ GEM
   specs:
     aasm (5.5.2)
       concurrent-ruby (~> 1.0)
-    action_text-trix (2.1.20)
+    action_text-trix (2.1.21)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -156,7 +165,7 @@ GEM
     base64 (0.3.0)
     bcrypt (3.1.22)
     benchmark (0.5.0)
-    bigdecimal (4.1.3)
+    bigdecimal (4.1.4)
     bindex (0.8.1)
     bson (5.2.1)
       base64
@@ -186,7 +195,7 @@ GEM
     crack (1.0.1)
       bigdecimal
       rexml
-    crass (1.0.9)
+    crass (1.0.10)
     csv (3.3.7)
     dartsass-sprockets (3.2.1)
       railties (>= 4.0.0)
@@ -198,7 +207,7 @@ GEM
     database_cleaner-mongoid (2.0.1)
       database_cleaner-core (~> 2.0.0)
       mongoid
-    date (3.6.0)
+    date (3.7.1)
     debug (1.11.1)
       irb (~> 1.10)
       reline (>= 0.3.8)
@@ -257,7 +266,7 @@ GEM
       dotenv (= 3.2.0)
       railties (>= 6.1)
     drb (2.3.0)
-    erb (6.0.7)
+    erb (6.1.0)
     erubi (1.13.1)
     execjs (2.10.2)
       json (>= 2)
@@ -268,7 +277,7 @@ GEM
       railties (>= 6.1.0)
     faker (3.8.0)
       i18n (>= 1.8.11, < 2)
-    faraday (2.15.1)
+    faraday (2.16.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -313,7 +322,7 @@ GEM
       domain_name (~> 0.5)
     i18n (1.15.2)
       concurrent-ruby (~> 1.0)
-    io-console (0.9.5)
+    io-console (0.9.6)
     io-endpoint (0.19.0)
       openssl (>= 3.3.0)
     io-event (1.22.3)
@@ -367,7 +376,7 @@ GEM
     mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1202)
+    mime-types-data (3.2026.1216)
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
     minitest (6.1.0)
@@ -386,10 +395,10 @@ GEM
       ostruct
     mongoid-locker (2.3.1)
       mongoid (>= 5.0, < 10)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
-    net-imap (0.6.8)
+    net-imap (0.6.9)
       date
       net-protocol
     net-pop (0.1.2)
@@ -410,7 +419,7 @@ GEM
     octokit (4.25.1)
       faraday (>= 1, < 3)
       sawyer (~> 0.9)
-    openssl (4.0.2)
+    openssl (4.1.0)
     orm_adapter (0.5.0)
     os_map_ref (0.5.0)
     ostruct (0.6.3)
@@ -427,7 +436,7 @@ GEM
     pp (0.6.4)
       prettyprint
     prettyprint (0.2.1)
-    prism (2.1.0)
+    prism (2.3.0)
     protocol-hpack (1.5.1)
     protocol-http (0.72.1)
     protocol-http1 (0.41.1)
@@ -482,7 +491,7 @@ GEM
       zeitwerk (~> 2.6)
     rainbow (3.1.1)
     rake (13.4.2)
-    rbs (4.2.0)
+    rbs (4.3.0)
       logger
       prism (>= 1.6.0)
       tsort
@@ -493,8 +502,8 @@ GEM
       tsort
     redcarpet (3.6.1)
     regexp_parser (2.13.4)
-    reline (0.7.0)
-      io-console (~> 0.5)
+    reline (0.8.0)
+      io-console (~> 0.9)
     responders (3.2.1)
       actionpack (>= 7.0)
       railties (>= 7.0)
@@ -607,7 +616,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     validates_email_format_of (1.8.2)
       i18n (>= 0.8.0)
@@ -651,6 +660,7 @@ DEPENDENCIES
   defra_ruby_aws
   defra_ruby_features
   defra_ruby_mocks
+  defra_ruby_padlock!
   defra_ruby_style
   defra_ruby_template (~> 6.6.0)
   devise
