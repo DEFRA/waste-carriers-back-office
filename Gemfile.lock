@@ -1,6 +1,6 @@
 GIT
   remote: https://github.com/DEFRA/waste-carriers-engine
-  revision: 856f2f45f91f0d8dcdccf380736713cdaf9dfa85
+  revision: bee0533e18cc6639ce7ffc90d276b47f26346aff
   branch: main
   specs:
     waste_carriers_engine (0.0.1)
@@ -31,7 +31,7 @@ GEM
   specs:
     aasm (5.5.2)
       concurrent-ruby (~> 1.0)
-    action_text-trix (2.1.20)
+    action_text-trix (2.1.21)
       railties
     actioncable (8.1.4.1)
       actionpack (= 8.1.4.1)
@@ -117,14 +117,14 @@ GEM
       console (~> 1.29)
       fiber-annotation
       io-event (~> 1.21)
-    async-http (0.105.0)
+    async-http (0.107.0)
       async (>= 2.35.1)
       async-pool (~> 0.12)
       io-endpoint (~> 0.18)
-      io-stream (~> 0.14)
+      io-stream (~> 0.15)
       protocol-http (~> 0.72)
-      protocol-http1 (~> 0.41)
-      protocol-http2 (~> 0.28)
+      protocol-http1 (~> 0.43)
+      protocol-http2 (~> 0.29)
       protocol-url (~> 0.2)
     async-http-faraday (0.24.0)
       async-http (~> 0.99)
@@ -156,7 +156,7 @@ GEM
     base64 (0.3.0)
     bcrypt (3.1.22)
     benchmark (0.5.0)
-    bigdecimal (4.1.3)
+    bigdecimal (4.1.4)
     bindex (0.8.1)
     bson (5.2.1)
       base64
@@ -186,7 +186,7 @@ GEM
     crack (1.0.1)
       bigdecimal
       rexml
-    crass (1.0.9)
+    crass (1.0.10)
     csv (3.3.7)
     dartsass-sprockets (3.2.1)
       railties (>= 4.0.0)
@@ -256,7 +256,7 @@ GEM
     dotenv-rails (3.2.0)
       dotenv (= 3.2.0)
       railties (>= 6.1)
-    drb (2.3.0)
+    drb (2.3.2)
     erb (6.1.0)
     erubi (1.13.1)
     execjs (2.10.2)
@@ -268,7 +268,7 @@ GEM
       railties (>= 6.1.0)
     faker (3.8.0)
       i18n (>= 1.8.11, < 2)
-    faraday (2.15.1)
+    faraday (2.17.0)
       faraday-net_http (>= 2.0, < 3.6)
       json
       logger
@@ -317,7 +317,7 @@ GEM
     io-endpoint (0.19.0)
       openssl (>= 3.3.0)
     io-event (1.22.3)
-    io-stream (0.14.0)
+    io-stream (0.15.0)
       openssl (>= 3.3)
     irb (1.19.0)
       pp (>= 0.6.0)
@@ -367,7 +367,7 @@ GEM
     mime-types (3.7.1)
       logger
       mime-types-data (~> 3.2025, >= 3.2025.0507)
-    mime-types-data (3.2026.1202)
+    mime-types-data (3.2026.1222)
     mini_mime (1.1.5)
     mini_portile2 (2.8.9)
     minitest (6.1.0)
@@ -386,7 +386,7 @@ GEM
       ostruct
     mongoid-locker (2.3.1)
       mongoid (>= 5.0, < 10)
-    net-http (0.10.0)
+    net-http (0.11.1)
       net-protocol (>= 0.3.0)
       uri (>= 0.11.1)
     net-imap (0.6.9)
@@ -401,7 +401,7 @@ GEM
     netrc (0.11.0)
     nio4r (2.7.5)
     nkf (0.3.0)
-    nokogiri (1.19.7)
+    nokogiri (1.19.8)
       mini_portile2 (~> 2.8.2)
       racc (~> 1.4)
     notifications-ruby-client (5.4.0)
@@ -410,7 +410,7 @@ GEM
     octokit (4.25.1)
       faraday (>= 1, < 3)
       sawyer (~> 0.9)
-    openssl (4.0.2)
+    openssl (4.1.0)
     orm_adapter (0.5.0)
     os_map_ref (0.5.0)
     ostruct (0.6.3)
@@ -428,12 +428,12 @@ GEM
       prettyprint
     prettyprint (0.2.1)
     prism (2.3.0)
-    protocol-hpack (1.5.1)
+    protocol-hpack (1.7.0)
     protocol-http (0.72.1)
-    protocol-http1 (0.41.1)
+    protocol-http1 (0.43.1)
       protocol-http (~> 0.68)
-    protocol-http2 (0.29.2)
-      protocol-hpack (~> 1.4)
+    protocol-http2 (0.30.0)
+      protocol-hpack (~> 1.7)
       protocol-http (~> 0.62)
     protocol-url (0.19.0)
     public_suffix (7.1.0)
@@ -607,7 +607,7 @@ GEM
     unicode-display_width (3.3.0)
       unicode-emoji (~> 4.3)
     unicode-emoji (4.3.0)
-    uri (1.1.2)
+    uri (1.1.4)
     useragent (0.16.11)
     validates_email_format_of (1.8.2)
       i18n (>= 0.8.0)
